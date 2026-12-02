@@ -5,6 +5,7 @@ float	%f
 double	%lf
 char	%c
 string	%s
+hexadecimal %x
 
 > scanf
 Sempre usar & para ler variáveis simples.
@@ -219,6 +220,8 @@ p[1].idade (18) < p[0].idade (30)
   15. D) Puritiba
 
   * LEMBRAR DO ASCII para as questões B E C
+    A = 65
+    a = 97
   ---------------------------------------------
   EXERCICIOS MÓDULOS 7, 8 e 9
 
@@ -260,4 +263,4 @@ LEMBRAR QUE F É FIBONNACI
   EXERCICIOS PROVA RA1
   1. E) 11
   2. sqrt faz raiz quadrada, pow calcula elevado (a^b) = C) 4
-  3. char = 1 byte, float = 4 bytes, int = 4bytes
+  3. char e bool = 1 byte, float, int = 4 bytes, double = 8 bytes
