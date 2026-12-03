@@ -1,0 +1,10 @@
+PIM não vale pra redução ao absurdo
+
+AULA 10 - RECURSÃO
+> Recursão (Define usando ele mesmo)
+Sequência: Valor inicial (P(1) = 2) e regra recursiva (próx termo) (P(n) = 2P(n-1)
+  Com potência: a^1 = a, a^n = a*a^n-1, n>1
+  Com fatorial: 0! = 1, n! = n(n-1)!
+**PA quando soma/subtrai
+**PG quando multiplica/divide
+> Forma fechada
