@@ -263,4 +263,11 @@ LEMBRAR QUE F É FIBONNACI
   EXERCICIOS PROVA RA1
   1. E) 11
   2. sqrt faz raiz quadrada, pow calcula elevado (a^b) = C) 4
-  3. char e bool = 1 byte, float, int = 4 bytes, double = 8 bytes
+  3. ****char e bool = 1 byte, float, int = 4 bytes, double = 8 bytes Então: y = 0x828 x = 0x82c
+  4. 10 - 3 = D) 7
+  5. ****D) y
+  6. encrypt (pelo next +1 e next +1) adiciona +2 no número C) 571 
+  7. C) Ana
+  8. ****
+   ---------------------------------------------
+  EXERCICIOS PROVA RA2
