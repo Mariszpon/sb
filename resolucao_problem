@@ -1,0 +1,54 @@
+PIM não vale pra redução ao absurdo
+
+AULA 10 - RECURSÃO
+> Recursão (Define usando ele mesmo)
+Sequência: Valor inicial (P(1) = 2) e regra recursiva (próx termo) (P(n) = 2P(n-1)
+  Com potência: a^1 = a, a^n = a*a^n-1, n>1
+  Com fatorial: 0! = 1, n! = n(n-1)!
+PA quando soma/subtrai, expanda 4 ou 5 termos e encontre a fórmula
+PG quando multiplica/divide, expanda e procure a potência
+> Forma fechada
+P(1) = 2, P(n) = 2P(n-1), n>1 escreve como P(n) = 2^n, n>0
+Expande, identifica o padrão, cria a fórmula (conjectura: chute) e verifica por indução (Se aparecer "mostre que a fórmula fechada está correta, faz PIM"
+Indução: Prova com base P(n0) e passo P(k) -> O(k+1)
+Recursão: define em termos de sí mesmo: S(1) = valor inicial, S(n) = f(S(n-1)), n>1
+
+*ver caderno
+
+ÁLGEBRA DE BOOLE
++ = ou : V se uma for V
+· = e : V se todas forem V
+' = não
+1 = Verdade
+0 = falso
+> Complementar
+    A+A′=1 
+    AA′=0
+    ex. x+x′ vira 1
+> Identidade
+    A+0=A
+    A⋅1=A
+    ex. x+0 vira x
+> Dominação
+    A+1=1
+    A⋅0=0
+    ex. x+1 vira 1
+> Idempotência
+    (A+B)′=A′B′
+    (AB)′=A′+B′
+    ex. (x+y)′ vira x′y′
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
